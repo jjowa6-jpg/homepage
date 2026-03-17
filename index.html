@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박채민 - 프론트엔드/백엔드 개발자 포트폴리오</title>
+    <!-- Pretendard Font -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-theme">
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">CM.dev</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-content fade-in-up">
+            <span class="greeting">안녕하세요, 저는</span>
+            <h1 class="catchphrase">비즈니스 문제를 우아한 코드로 해결하는<br><span class="highlight">개발자 박채민</span>입니다.</h1>
+            <p class="sub-text">사용자 경험을 최우선으로 생각하며, 유지보수하기 좋은 깔끔한 아키텍처를 지향합니다.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">내 프로젝트 보기</a>
+                <a href="#contact" class="btn btn-secondary">이력서 다운로드</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">About Me</h2>
+            <div class="about-grid fade-in-up">
+                <div class="about-text">
+                    <p>안녕하세요! <strong>박채민</strong>입니다. 코드를 통해 비즈니스 가치를 창출하고, 사용자에게 긍정적인 임팩트를 주는 것을 목표로 합니다.</p>
+                    <p>단순히 작동하는 코드를 넘어, <strong>"왜 이 기술을 사용해야 하는가?"</strong>를 항상 깊이 고민하며 논리적인 아키텍처를 설계합니다. 팀원들과의 소통과 협업을 중요하게 생각합니다.</p>
+                </div>
+                <!-- Tech Stack Card -->
+                <div class="tech-stack glass-card">
+                    <h3>Tech Stack</h3>
+                    <div class="skills">
+                        <!-- Frontend -->
+                        <span class="skill-tag"><i class="fab fa-js"></i> JavaScript(ES6+)</span>
+                        <span class="skill-tag"><i class="fab fa-react"></i> React.js</span>
+                        <span class="skill-tag"><i class="fab fa-html5"></i> HTML5 / CSS3</span>
+                        <!-- Backend / Devops -->
+                        <span class="skill-tag"><i class="fab fa-node-js"></i> Node.js</span>
+                        <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+                        <!-- Tools -->
+                        <span class="skill-tag"><i class="fab fa-git-alt"></i> Git & GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">핵심 프로젝트</h2>
+            <div class="projects-grid fade-in-up">
+                
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>혁신적인 웹 서비스 최적화</h3>
+                            <div class="project-links">
+                                <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <p class="problem"><strong>Problem:</strong> 기존 서비스의 느린 로딩 속도와 복잡한 UI로 인한 사용자 이탈율 증가 현상.</p>
+                        <p class="solution"><strong>Solution:</strong> 상태 관리 최적화를 통한 렌더링 성능 개선 및 마이크로 인터랙션 도입.</p>
+                        <p class="result"><strong>Result:</strong> 사용자 체류 시간 30% 증가, 초기 페이지 로드 속도 50% 단축.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>JavaScript</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>사내 자동화 툴봇 개발</h3>
+                            <div class="project-links">
+                                <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <p class="problem"><strong>Problem:</strong> 매일 반복적인 수작업 데이터 취합으로 인한 팀원들의 시간 낭비 및 에러 발생.</p>
+                        <p class="solution"><strong>Solution:</strong> Python을 활용한 데이터 파이프라인 구축 및 슬랙 봇 연동 알림 자동화.</p>
+                        <p class="result"><strong>Result:</strong> 팀 내 작업 시간 주당 10시간 절약, 에러율 사실상 0% 달성.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Slack API</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Experience & Education</h2>
+            <div class="timeline fade-in-up">
+                
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023.03 - 현재</div>
+                    <div class="timeline-content">
+                        <h3>프론트엔드/백엔드 실무 심화 과정</h3>
+                        <p>소프트웨어 아키텍처 및 웹 성능 최적화 역량 강화. 실무 기반 팀 프로젝트 리더 역할 수행하며 원활한 커뮤니케이션 리딩.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2022.03 - 2023.02</div>
+                    <div class="timeline-content">
+                        <h3>오픈소스 기여 및 기술 블로그 운영</h3>
+                        <p>자료구조/알고리즘 및 프로젝트 트러블슈팅 경험 지속적 포스팅. 유용한 오픈소스 라이브러리에 버그 픽스 PR 제출 및 Merge 성공.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container fade-in-up">
+            <h2 class="section-title text-center">Get In Touch</h2>
+            <p class="contact-desc text-center">열정적인 팀에서의 새로운 도전을 기다립니다. 뛰어난 동료들과 함께 성장하고 싶습니다!</p>
+            
+            <div class="contact-box glass-card">
+                <a href="mailto:your.email@example.com" class="btn btn-primary contact-btn">면접/커피챗 제안하기 (Email)</a>
+                <div class="social-links mt-4">
+                    <a href="https://github.com" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" target="_blank" title="Tech Blog"><i class="fas fa-blog"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 박채민. All rights reserved.</p>
+    </footer>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
